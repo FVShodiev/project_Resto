@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="img/R_favikon.svg" type="image/x-icon">
+    <title>Resto ваш любимый ресторан</title>
+</head>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #111111;
+    font-family: 'Roboto', sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 60px;
+    background-color: #1C1C1C;
+    margin-bottom: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+}
+
+.logo {
+    width: 80px;
+    height: 40px;
+}
+
+.nav ul {
+    display: flex;
+    list-style-type: none;
+    gap: 20px;
+}
+
+.nav_link {
+    color: #E5E5E5;
+    text-decoration: none;
+    font-weight: 500;
+    cursor: pointer;
+    text-decoration: underline;
+    text-decoration-color: transparent;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 4px;
+    transition: color 0.3s ease, text-decoration-color 0.3s ease;
+}
+
+.nav_link:hover {
+    color: #b6b2b2;
+    text-decoration-color: #FF9800;
+}
+
+.c_btn {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-cart,
+.btn-login {
+    border-radius: 10px;
+    padding: 8px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn-login {
+    background-color: #FF9800;
+    color: #ffffff;
+    border: none;
+}
+
+.btn-login:hover {
+    background-color: #a7a4a4;
+    border-color: #1C1C1C;
+}
+
+.btn-cart {
+    background-color: #1C1C1C;
+    color: #a7a4a4;
+    border: 2px solid #FF9800;
+}
+
+.btn-cart:hover {
+    background-color: #a7a4a4;
+    color: #1C1C1C;
+    border-color: #1C1C1C;
+}
+
+.cart-icon {
+    width: 25px;
+    height: 25px;
+}
+
+@media (max-width: 576px) {
+
+    .btn-cart,
+    .btn-login {
+        font-size: 12px;
+        padding: 6px 10px;
+
+    }
+
+}
+
+@media (max-width: 768px) {
+    header {
+        padding: 20px;
+    }
+
+    nav {
+        display: none;
+    }
+
+    .nav_link {
+        font-size: 14px;
+        white-space: nowrap;
+    }
+
+    .bot-nav {
+        position: fixed;
+        bottom: 20px;
+        z-index: 1000;
+        display: flex;
+        left: 50%;
+        transform: translateX(-50%);
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        background-color: rgba(28, 28, 28, 0.85);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        padding: 15px 20px;
+        border-radius: 12px;
+    }
+
+}
+
+
+@media (min-width: 1200px) {
+    .nav_link {
+        font-size: 16px;
+    }
+}
+</style>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="../"><img class="logo" src="img/logo.svg" alt="Логотип ресторана Resto"></a>
+        </div>
+
+        <nav class="nav bot-nav">
+            <ul>
+                <li>
+                    <a class="nav_link">Меню</a>
+                </li>
+                <li>
+                    <a class="nav_link">О нас</a>
+                </li>
+                <li>
+                    <a class="nav_link">Контакты</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="c_btn">
+            <button id="cart-btn" class="btn-cart"><img class="cart-icon" src="img/Cart.svg" alt="Корзина">
+            </button>
+            <button id="login-btn" class="btn-login"><img class="cart-icon" src="img/Profile.svg"
+                    alt="Войти"></button>
+        </div>
+    </header>
