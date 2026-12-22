@@ -10,29 +10,36 @@
 </head>
 
 <body>
-    <header>
-        <div class="logo">
-            <a href="../"><img class="logo" src="img/Logo.svg" alt="Логотип ресторана Resto"></a>
-        </div>
+    <header class="header">
+        <div class="inner">
+            <a href="#" class="logo"><img src="../img/Logo.svg" alt="Логотип ресторана"></a>
 
-        <nav class="nav bot-nav">
-            <ul>
-                <li>
-                    <a class="nav_link">Меню</a>
-                </li>
-                <li>
-                    <a class="nav_link">О нас</a>
-                </li>
-                <li>
-                    <a class="nav_link">Контакты</a>
-                </li>
-            </ul>
-        </nav>
+            <nav class="nav" aria-label="Основная навигация">
+                <a href="#menu" class="nav_link">Меню</a>
+                <a href="#about" class="nav_link">О нас</a>
+                <a href="#contacts" class="nav_link">Контакты</a>
+            </nav>
 
-        <div class="c_btn">
-            <button id="cart-btn" class="btn-cart"><img class="cart-icon" src="img/Cart.svg" alt="Корзина">
-            </button>
-            <button id="login-btn" class="btn-login"><img class="cart-icon" src="img/Profile.svg"
-                    alt="Войти"></button>
+            <div class="header_actions">
+                <a href="#cart" class="btn_cart" aria-label="Корзина"><img class="btn_icon" src="../img/Cart.svg"
+                        alt="Корзина"></a>
+                <a href="#profile" class="btn_profile" aria-label="Профиль"><img class="btn_icon"
+                        src="../img/Profile.svg" alt="Профиль"></a>
+            </div>
         </div>
     </header>
+    <main>
+    <section class="hero" aria-label="Главный экран">
+        <div class="hero_container">
+            <div class="hero_content">
+                <span class="hero_eyebrow"> Комфорт &amp; быстрота · 9:00–23:00</span>
+                <h1 class="hero_title">Прожарка имеет значение</h1>
+                <p class="hero_subtitle">
+                    Готовим к вашему приходу или отправке, сохраняя вкус и текстуру каждого блюда </p>
+                <div class="hero_actions">
+                    <a href="#menu" class="btn btn_hero">В меню</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
