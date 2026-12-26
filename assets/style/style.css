@@ -640,17 +640,9 @@ body {
     }
 
     .product {
-        display: flex;
-        overflow-x: auto;
-        gap: 16px;
-        padding: 0 20px 12px;
-        scroll-snap-type: x mandatory;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .product::-webkit-scrollbar {
-        display: none;
+     display: grid;
+     grid-template-columns: repeat(3,1fr);
+     gap: 12px;
     }
 
     .p_card {
@@ -688,7 +680,7 @@ body {
     }
 
     .categories {
-        padding: 0 0 0 20px;
+        padding: 20px;
     }
 
     .ul_cat {
@@ -701,10 +693,11 @@ body {
     }
 
     .product {
-        gap: 14px;
-        padding-inline: 16px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap:12px;
     }
-
+    
     .p_card {
         flex: 0 0 84%;
     }
