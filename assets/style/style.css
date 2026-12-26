@@ -230,7 +230,7 @@ body {
 .ul_cat button.active {
     background: #ff9800;
     border-color: #ff9800;
-    color: #ffffff;
+    color: #141414;
 }
 
 .ul_cat button:hover {
