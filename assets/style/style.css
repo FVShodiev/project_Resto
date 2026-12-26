@@ -700,7 +700,9 @@ body {
         padding: 48px 20px;
     }
 
-   
+   .categories{
+       padding:40px 20px;
+   }
 
     .ul_cat {
         gap: 8px;
@@ -719,6 +721,12 @@ body {
 
     .p_card {
         flex: 0 0 84%;
+    }
+
+    .offers {
+        margin-block: 32px;
+        padding-inline: 0;
+        padding: 0 0 0 20px;
     }
 
     .footer_inner,
