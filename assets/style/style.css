@@ -607,7 +607,7 @@ body {
 
 @media (max-width: 1024px) {
     .categories {
-        padding: 40px 0;
+        padding:40px 60px;
     }
 
     .categor_list {
@@ -619,7 +619,6 @@ body {
         justify-content: flex-start;
         gap: 10px;
         overflow-x: auto;
-        padding: 5px 20px 12px;
         scrollbar-width: none;
         -webkit-overflow-scrolling: touch;
         scroll-snap-type: x proximity;
@@ -640,9 +639,9 @@ body {
     }
 
     .product {
-     display: grid;
-     grid-template-columns: repeat(3,1fr);
-     gap: 12px;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
     }
 
     .p_card {
@@ -652,12 +651,34 @@ body {
     }
 
     .offers {
-        padding-inline: 20px;
+        margin-block: 32px;
+        padding-inline: 0;
+        padding: 0 0 0 60px;
+    }
+
+    .offers__grid {
+        display: flex;
+        overflow-x: auto;
+        gap: 14px;
+        padding: 0 16px 8px;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .offers__grid::-webkit-scrollbar {
+        display: none;
+    }
+
+    .offer-card {
+        flex: 0 0 84%;
+        height: 320px;
+        scroll-snap-align: start;
     }
 
     .footer_inner,
     .footer_bottom {
-        padding-inline: 20px;
+        padding: 60px;
     }
 
     .footer_inner {
@@ -679,9 +700,7 @@ body {
         padding: 48px 20px;
     }
 
-    .categories {
-        padding: 20px;
-    }
+   
 
     .ul_cat {
         gap: 8px;
@@ -694,20 +713,18 @@ body {
 
     .product {
         display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap:12px;
+        grid-template-columns: repeat(1, 1fr);
+        gap: 12px;
     }
-    
+
     .p_card {
         flex: 0 0 84%;
     }
 
-    .offers {
-        margin-block: 32px;
-        padding-inline: 0;
-        padding: 0 0 0 20px;
+    .footer_inner,
+    .footer_bottom {
+        padding: 20px;
     }
-
 
     .footer_inner {
         grid-template-columns: 1fr;
@@ -740,26 +757,6 @@ body {
         background:
             linear-gradient(180deg, rgba(16, 15, 14, 0.88) 0%, rgba(16, 15, 14, 0.72) 55%, rgba(16, 15, 14, 0.92) 100%),
             url("../../img/bg/hero.webp") right / cover no-repeat;
-    }
-
-    .offers__grid {
-        display: flex;
-        overflow-x: auto;
-        gap: 14px;
-        padding: 0 16px 8px;
-        scroll-snap-type: x mandatory;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-    }
-
-    .offers__grid::-webkit-scrollbar {
-        display: none;
-    }
-
-    .offer-card {
-        flex: 0 0 84%;
-        height: 320px;
-        scroll-snap-align: start;
     }
 }
 
