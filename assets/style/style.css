@@ -351,22 +351,23 @@ body {
 }
 
 .p_card_btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    padding: 9px 16px;
-    border-radius: 12px;
-    font-size: 14px;
-    font-weight: 600;
-    text-decoration: none;
-    color: #ffffff;
-    background: #ff9800;
-    transition: filter 0.2s ease, transform 0.2s ease;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 9px 16px;
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  color: #141414;
+  background: #ff9800;
+  transition: background-color 0.2s ease, transform 0.2s ease;
 }
 
-.p_card_btn:hover {
-    filter: brightness(0.7);
-    transform: translateY(-1px);
+.p_card_btn:hover,
+.p_card_btn:focus-visible {
+  background: #e08200;
+  transform: translateY(-1px);
 }
 
 /* Предложки */
