@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
+    <meta name="theme-color" content="#1c1c1c" />
     <meta name="description"
         content="Меню ресторана Resto: пицца, бургеры, комбо-предложения и быстрый заказ. Удобный фильтр по категориям и актуальные акции." />
     <meta property="og:type" content="website" />
@@ -15,15 +15,15 @@
     <meta property="og:url" content="https://fvshodiev.github.io/project_Resto/" />
     <meta property="og:image" content="https://fvshodiev.github.io/project_Resto/img/offers/tree_p.webp" />
     <meta property="og:image:alt" content="Три пиццы для большой компании" />
-
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Resto — меню, акции и комбо-предложения" />
     <meta name="twitter:description"
         content="Пицца, бургеры и комбо-предложения в Resto. Быстрый выбор по категориям." />
     <meta name="twitter:image" content="https://fvshodiev.github.io/project_Resto/img/offers/tree_p.webp" />
-    <link rel="shortcut icon" href="img/icon/R_favikon.svg" type="image/x-icon">
-    <link rel="stylesheet" href="assets/style/style.css">
+    <link rel="icon" href="img/icon/R_favikon.svg" type="image/svg+xml">
     <link rel="preload" as="image" href="img/bg/hero.webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/style/tokens.css?v=1">
+    <link rel="stylesheet" href="assets/style/style-main.css?v=1">
     <title>Resto ваш любимый ресторан меню, акции и заказ пиццы и бургеров</title>
 </head>
 
@@ -58,8 +58,8 @@
             </div>
         </div>
     </div>
-</section><section class="categories" aria-label="Категории товаров" id="menu">
-    <h2 class="categories__title">Меню</h2>
+</section><section class="cards-section cards-section--menu" aria-label="Категории товаров" id="menu">
+    <h2 class="cards-section__title">Меню</h2>
     <nav class="categor_list" aria-label="Категории меню">
         <ul class="ul_cat">
             <li><button type="button" class="active" data-category="pizza">Пицца</button></li>
@@ -72,454 +72,425 @@
         </ul>
     </nav>
 
-    <div class="product">
+
+    <div class="cards-grid">
         <!-- Пицца -->
-        <article class="p_card" data-category="pizza">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/pizza/ch_p.webp" alt="Сырная пицца" loading="lazy" decoding="async" />
-                <span class="p_card_badge">Пицца</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Сырная пицца</h3>
-                <p class="p_card_desc">Пицаа с большим количеством сыра</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">25 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="pizza">
+            <img class="card__img" src="img/pizza/ch_p.webp" alt="Сырная пицца" decoding="async" />
+            <span class="card__badge">Пицца</span>
+            <div class="card__body">
+                <h3 class="card__title">Сырная пицца</h3>
+                <p class="card__desc">Пицца с большим количеством сыра</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">25 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
-        <article class="p_card" data-category="pizza">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/pizza/met_p.webp" alt="Мясная пицца" loading="lazy" decoding="async" />
-                <span class="p_card_badge">Пицца</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Мясная пицца</h3>
-                <p class="p_card_desc">Пицаа с мясной начинкой</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">30 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
-                </div>
-            </div>
-        </article>
-        <article class="p_card" data-category="pizza">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/pizza/veg_p.webp" alt="Пицца с овощами" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Пицца</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Овощняя пицца</h3>
-                <p class="p_card_desc">Пицаа с добовлением овощей</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">20 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="pizza">
+            <img class="card__img" src="img/pizza/met_p.webp" alt="Мясная пицца" decoding="async" />
+            <span class="card__badge">Пицца</span>
+            <div class="card__body">
+                <h3 class="card__title">Мясная пицца</h3>
+                <p class="card__desc">Пицца с мясной начинкой</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">30 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
-        <!-- бургеры -->
-        <article class="p_card" data-category="burger">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/burger/b_becon.webp" alt="Бургер с беконом" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Бургер</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Бургер с беконом</h3>
-                <p class="p_card_desc">Сочный вкусный бургер</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">15 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="pizza">
+            <img class="card__img" src="img/pizza/veg_p.webp" alt="Пицца с овощами" decoding="async" />
+            <span class="card__badge">Пицца</span>
+            <div class="card__body">
+                <h3 class="card__title">Овощная пицца</h3>
+                <p class="card__desc">Пицца с добавлением овощей</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">20 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="burger">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/burger/b_chi.webp" alt="Бургер с куриной котлеттой" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Бургер</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Бургер с куриной котлеттой</h3>
-                <p class="p_card_desc">Вкусный бурегр всегда под рукой</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">25 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+
+        <!-- Бургеры -->
+        <article class="card card--menu" data-category="burger">
+            <img class="card__img" src="img/burger/b_becon.webp" alt="Бургер с беконом" decoding="async" />
+            <span class="card__badge">Бургер</span>
+            <div class="card__body">
+                <h3 class="card__title">Бургер с беконом</h3>
+                <p class="card__desc">Сочный вкусный бургер</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">15 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="burger">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/burger/b_mash.webp" alt="Бургер с грибами" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Бургер</span>
+
+        <article class="card card--menu" data-category="burger">
+            <img class="card__img" src="img/burger/b_chi.webp" alt="Бургер с куриной котлетой" decoding="async" />
+            <span class="card__badge">Бургер</span>
+            <div class="card__body">
+                <h3 class="card__title">Бургер с куриной котлетой</h3>
+                <p class="card__desc">Вкусный бургер всегда под рукой</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">25 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
+                </div>
             </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Бургер с грибами</h3>
-                <p class="p_card_desc">Бургер с акциентом на грибы</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">28 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        </article>
+
+        <article class="card card--menu" data-category="burger">
+            <img class="card__img" src="img/burger/b_mash.webp" alt="Бургер с грибами" decoding="async" />
+            <span class="card__badge">Бургер</span>
+            <div class="card__body">
+                <h3 class="card__title">Бургер с грибами</h3>
+                <p class="card__desc">Бургер с акцентом на грибы</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">28 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
         <!-- Салаты -->
-        <article class="p_card" data-category="salad">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/salad/fish_sal.webp" alt="Салат из криветок" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Салат</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Салат из криветок</h3>
-                <p class="p_card_desc">Неповторимый вкус креветок, запомниться на долго</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">50 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="salad">
+            <img class="card__img" src="img/salad/fish_sal.webp" alt="Салат из креветок" decoding="async" />
+            <span class="card__badge">Салат</span>
+            <div class="card__body">
+                <h3 class="card__title">Салат из креветок</h3>
+                <p class="card__desc">Неповторимый вкус креветок, запомнится надолго</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">50 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="salad">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/salad/sezar.webp" alt="Салат Цезарь" loading="lazy" decoding="async" />
-                <span class="p_card_badge">Салат</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Салат Цезарь</h3>
-                <p class="p_card_desc">Неповторимый вкус</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">48 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+
+        <article class="card card--menu" data-category="salad">
+            <img class="card__img" src="img/salad/sezar.webp" alt="Салат Цезарь" decoding="async" />
+            <span class="card__badge">Салат</span>
+            <div class="card__body">
+                <h3 class="card__title">Салат Цезарь</h3>
+                <p class="card__desc">Неповторимый вкус</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">48 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="salad">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/salad/veg_sal.webp" alt="Овощной салат" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Салат</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Овощной салат</h3>
-                <p class="p_card_desc">Сделано из свежайщих ингредиентов</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">50 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+
+        <article class="card card--menu" data-category="salad">
+            <img class="card__img" src="img/salad/veg_sal.webp" alt="Овощной салат" decoding="async" />
+            <span class="card__badge">Салат</span>
+            <div class="card__body">
+                <h3 class="card__title">Овощной салат</h3>
+                <p class="card__desc">Сделано из свежайших ингредиентов</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">50 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
         <!-- Горячие блюда -->
-        <article class="p_card" data-category="hot">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/dishes/fish.webp" alt="Горячее блюдо их рыбы" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Горячее блюдо</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Свеже приготловленная рыба</h3>
-                <p class="p_card_desc">Неповторимый вкус запомниться на долго</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">78 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="hot">
+            <img class="card__img" src="img/dishes/fish.webp" alt="Горячее блюдо из рыбы" decoding="async" />
+            <span class="card__badge">Горячее блюдо</span>
+            <div class="card__body">
+                <h3 class="card__title">Свежеприготовленная рыба</h3>
+                <p class="card__desc">Неповторимый вкус запомнится надолго</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">78 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="hot">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/dishes/mashrum.webp" alt="Макароны с грибами" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Горячее блюдо</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Макароны с грибами</h3>
-                <p class="p_card_desc">Неповторимый вкус с нотками грибов</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">55 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+
+        <article class="card card--menu" data-category="hot">
+            <img class="card__img" src="img/dishes/mashrum.webp" alt="Макароны с грибами" decoding="async" />
+            <span class="card__badge">Горячее блюдо</span>
+            <div class="card__body">
+                <h3 class="card__title">Макароны с грибами</h3>
+                <p class="card__desc">Неповторимый вкус с нотками грибов</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">55 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="hot">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/dishes/steyk.webp" alt="Стейк с овощами" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Горячее блюдо</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Стейк с овощами</h3>
-                <p class="p_card_desc">Говяжий стейк с овощами необычный вкус</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">90 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+
+        <article class="card card--menu" data-category="hot">
+            <img class="card__img" src="img/dishes/steyk.webp" alt="Стейк с овощами" decoding="async" />
+            <span class="card__badge">Горячее блюдо</span>
+            <div class="card__body">
+                <h3 class="card__title">Стейк с овощами</h3>
+                <p class="card__desc">Говяжий стейк с овощами, необычный вкус</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">90 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
         <!-- Закуски -->
-        <article class="p_card" data-category="snack">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/appetizers/cheez_snek.webp" alt="Сырные палочки и луковые кольца"
-                    loading="lazy" decoding="async" />
-                <span class="p_card_badge">Закуски
-                </span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Сырные палочки и луковые кольца</h3>
-                <p class="p_card_desc">Хорошо обжаренные палочки и кольца</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">15 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="snack">
+            <img class="card__img" src="img/appetizers/cheez_snek.webp" alt="Сырные палочки и луковые кольца"
+                decoding="async" />
+            <span class="card__badge">Закуски</span>
+            <div class="card__body">
+                <h3 class="card__title">Сырные палочки и луковые кольца</h3>
+                <p class="card__desc">Хорошо обжаренные палочки и кольца</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">15 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="snack">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/appetizers/hot_chiken.webp" alt="Жаренные крылишки и ножки"
-                    loading="lazy" decoding="async" />
-                <span class="p_card_badge">Закуски</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Жаренные крылышки и ножки</h3>
-                <p class="p_card_desc">Отлично пожаренные ножки и крылишки</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">35 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+
+        <article class="card card--menu" data-category="snack">
+            <img class="card__img" src="img/appetizers/hot_chiken.webp" alt="Жареные крылышки и ножки"
+                decoding="async" />
+            <span class="card__badge">Закуски</span>
+            <div class="card__body">
+                <h3 class="card__title">Жареные крылышки и ножки</h3>
+                <p class="card__desc">Отлично пожаренные ножки и крылышки</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">35 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
-        <article class="p_card" data-category="snack">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/appetizers/italic.webp" alt="Нарезки багета с вкусной начинкой"
-                    loading="lazy" decoding="async" />
-                <span class="p_card_badge">Закуски</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Багет с добавками</h3>
-                <p class="p_card_desc">Неповторимый вкус багета с добавками</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">15 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+
+        <article class="card card--menu" data-category="snack">
+            <img class="card__img" src="img/appetizers/italic.webp" alt="Нарезки багета с начинкой" decoding="async" />
+            <span class="card__badge">Закуски</span>
+            <div class="card__body">
+                <h3 class="card__title">Багет с добавками</h3>
+                <p class="card__desc">Неповторимый вкус багета с добавками</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">15 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
         <!-- Десерты -->
-        <article class="p_card" data-category="dessert">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/dessert/fruit_p.webp" alt="Фруктовый десерт" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Десерты</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Фруктовый десерт</h3>
-                <p class="p_card_desc">Запомнится на долго</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">40 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
-                </div>
-            </div>
-        </article>
-        <article class="p_card" data-category="dessert">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/dessert/shoco_des.webp" alt="Шоколадный десерт" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Десерты</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Шоколадный десерт</h3>
-                <p class="p_card_desc">Шоколад с вкусной добавкой</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">43 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
-                </div>
-            </div>
-        </article>
-        <article class="p_card" data-category="dessert">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/dessert/tiram.webp" alt="Тирамису" loading="lazy" decoding="async" />
-                <span class="p_card_badge">Десерты</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Тирамису</h3>
-                <p class="p_card_desc">Нежный и неповторимый вкус тирамису</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">25 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="dessert">
+            <img class="card__img" src="img/dessert/fruit_p.webp" alt="Фруктовый десерт" decoding="async" />
+            <span class="card__badge">Десерты</span>
+            <div class="card__body">
+                <h3 class="card__title">Фруктовый десерт</h3>
+                <p class="card__desc">Запомнится надолго</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">40 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
-        <!--  Напитки-->
-        <article class="p_card" data-category="drink">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/drinks/limon.webp" alt="Нектар со вкусмо апельсина" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Напитки</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Нектар апельсина</h3>
-                <p class="p_card_desc">Нежный и неповторимый вкус</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">25 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
-                </div>
-            </div>
-        </article>
-        <article class="p_card" data-category="drink">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/drinks/lim.webp" alt="Напитки со вкусом лайма" loading="lazy"
-                    decoding="async" />
-                <span class="p_card_badge">Напитки</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Ароматный лайм</h3>
-                <p class="p_card_desc">Нежный и приятный аромат лайма даст бодрости</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">25 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
-                </div>
-            </div>
-        </article>
-        <article class="p_card" data-category="drink">
-            <div class="p_card_media">
-                <img class="p_card_img" src="img/drinks/ananas.webp"
-                    alt="Напитки со вкусом ананаса и дольками апельсина" loading="lazy" decoding="async" />
-                <span class="p_card_badge">Напитки</span>
-            </div>
-            <div class="p_card_body">
-                <h3 class="p_card_title">Ананас с апельсином</h3>
-                <p class="p_card_desc">Свежий вкус ананаса и апельсина</p>
-                <div class="p_card_footer">
-                    <span class="p_card_count">13 сом</span>
-                    <a class="p_card_btn" href="#">Заказать</a>
+        <article class="card card--menu" data-category="dessert">
+            <img class="card__img" src="img/dessert/shoco_des.webp" alt="Шоколадный десерт" decoding="async" />
+            <span class="card__badge">Десерты</span>
+            <div class="card__body">
+                <h3 class="card__title">Шоколадный десерт</h3>
+                <p class="card__desc">Шоколад с вкусной добавкой</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">43 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
                 </div>
             </div>
         </article>
 
+        <article class="card card--menu" data-category="dessert">
+            <img class="card__img" src="img/dessert/tiram.webp" alt="Тирамису" decoding="async" />
+            <span class="card__badge">Десерты</span>
+            <div class="card__body">
+                <h3 class="card__title">Тирамису</h3>
+                <p class="card__desc">Нежный и неповторимый вкус тирамису</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">25 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- Напитки -->
+        <article class="card card--menu" data-category="drink">
+            <img class="card__img" src="img/drinks/limon.webp" alt="Нектар со вкусом апельсина" decoding="async" />
+            <span class="card__badge">Напитки</span>
+            <div class="card__body">
+                <h3 class="card__title">Нектар апельсина</h3>
+                <p class="card__desc">Нежный и неповторимый вкус</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">25 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card card--menu" data-category="drink">
+            <img class="card__img" src="img/drinks/lim.webp" alt="Напиток со вкусом лайма" decoding="async" />
+            <span class="card__badge">Напитки</span>
+            <div class="card__body">
+                <h3 class="card__title">Ароматный лайм</h3>
+                <p class="card__desc">Нежный и приятный аромат лайма даст бодрости</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">25 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
+                </div>
+            </div>
+        </article>
+
+        <article class="card card--menu" data-category="drink">
+            <img class="card__img" src="img/drinks/ananas.webp" alt="Напиток со вкусом ананаса и дольками апельсина"
+                decoding="async" />
+            <span class="card__badge">Напитки</span>
+            <div class="card__body">
+                <h3 class="card__title">Ананас с апельсином</h3>
+                <p class="card__desc">Свежий вкус ананаса и апельсина</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">13 TJS</span>
+                    </div>
+                    <a class="card__btn" href="#">Заказать</a>
+                </div>
+            </div>
+        </article>
     </div>
-</section>
-        <section class="offers">
-    <h3 class="offers__title">Спец предложения</h3>
-
-    <div class="offers__grid">
-        <article class="offer-card">
-            <img class="offer-card__img" src="img/offers/ch and m.webp" alt="Комбо 2 пиццы" loading="lazy" decoding="async"/>
-            <div class="offer-card__overlay"></div>
-
-            <span class="offer-card__badge">АКЦИЯ -20%</span>
-
-            <div class="offer-card__content">
-                <p class="offer-card__title">Сырная + Мясная</p>
-                <p class="offer-card__desc">Две большие пиццы по выгодной цене</p>
-                <div class="offer-card__footer">
-                    <div class="offer-card__price">
-                        <span class="offer-card__price-new">45 сом</span>
-                        <span class="offer-card__price-old">55 сом</span>
+</section><section class="cards-section cards-section--offers" id="special">
+    <h2 class="cards-section__title">Спец предложения</h2>
+    <div class="cards-grid">
+        <article class="card card--offer">
+            <img class="card__img" src="img/offers/ch and m.webp" alt="Комбо 2 пиццы" decoding="async" />
+            <span class="card__badge">Акция -20%</span>
+            <div class="card__body">
+                <h3 class="card__title">Сырная + Мясная</h3>
+                <p class="card__desc">Две большие пиццы по выгодной цене</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">45 TJS</span>
+                        <span class="card__price-old">55 TJS</span>
                     </div>
-                    <button class="offer-card__btn" type="button">Заказать</button>
+                    <button class="card__btn" type="button">Заказать</button>
                 </div>
             </div>
         </article>
-
-        <article class="offer-card">
-            <img class="offer-card__img" src="img/offers/dumbl.webp" alt="Обед на двоих" loading="lazy" decoding="async"/>
-            <div class="offer-card__overlay"></div>
-
-            <span class="offer-card__badge">ХИТ</span>
-
-            <div class="offer-card__content">
-                <p class="offer-card__title">Обед на двоих</p>
-                <p class="offer-card__desc">Пицца, закуски и два напитка
-                </p>
-                <div class="offer-card__footer">
-                    <div class="offer-card__price">
-                        <span class="offer-card__price-new">60 сом</span>
+        <article class="card card--offer">
+            <img class="card__img" src="img/offers/dumbl.webp" alt="Обед на двоих" decoding="async" />
+            <span class="card__badge">Хит</span>
+            <div class="card__body">
+                <h3 class="card__title">Обед на двоих</h3>
+                <p class="card__desc">Пицца, закуски и два напитка</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">60 TJS</span>
                     </div>
-                    <button class="offer-card__btn" type="button">Заказать</button>
+                    <button class="card__btn" type="button">Заказать</button>
                 </div>
             </div>
         </article>
-
-        <article class="offer-card">
-            <img class="offer-card__img" src="img/offers/tree_p.webp" alt="Семейный сет" loading="lazy" decoding="async"/>
-            <div class="offer-card__overlay"></div>
-
-            <span class="offer-card__badge">ВЫГОДНО</span>
-
-            <div class="offer-card__content">
-                <p class="offer-card__title">Семейный сет</p>
-                <p class="offer-card__desc">Три пиццы для большой компании</p>
-                <div class="offer-card__footer">
-                    <div class="offer-card__price">
-                        <span class="offer-card__price-new">75 сом</span>
-                        <span class="offer-card__price-old">90 сом</span>
+        <article class="card card--offer">
+            <img class="card__img" src="img/offers/tree_p.webp" alt="Семейный сет" decoding="async" />
+            <span class="card__badge">Выгодно</span>
+            <div class="card__body">
+                <h3 class="card__title">Семейный сет</h3>
+                <p class="card__desc">Три пиццы для большой компании</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">75 TJS</span>
+                        <span class="card__price-old">90 TJS</span>
                     </div>
-                    <button class="offer-card__btn" type="button">Заказать</button>
+                    <button class="card__btn" type="button">Заказать</button>
                 </div>
             </div>
         </article>
     </div>
 </section>
 
-
-<section class="offers offers--popular">
-    <h4 class="offers__title">Популярный выбор</h4>
-
-    <div class="offers__grid">
-        <article class="offer-card">
-            <img class="offer-card__img" src="img/pizza/ch_p.webp" alt="Сырная пицца" loading="lazy" decoding="async"/>
-            <div class="offer-card__overlay"></div>
-
-            <span class="offer-card__badge">ПИЦЦА</span>
-
-            <div class="offer-card__content">
-                <p class="offer-card__title">Сырная пицца</p>
-                <p class="offer-card__desc">Пицца с большим количеством сыра</p>
-                <div class="offer-card__footer">
-                    <div class="offer-card__price">
-                        <span class="offer-card__price-new">25 сом</span>
+<section class="cards-section cards-section--offers offers--popular" id="popular">
+    <h2 class="cards-section__title">Популярный выбор</h2>
+    <div class="cards-grid">
+        <article class="card card--offer">
+            <img class="card__img" src="img/pizza/ch_p.webp" alt="Сырная пицца" decoding="async" />
+            <span class="card__badge">ПИЦЦА</span>
+            <div class="card__body">
+                <h3 class="card__title">Сырная пицца</h3>
+                <p class="card__desc">Пицца с большим количеством сыра</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">25 TJS</span>
                     </div>
-                    <button class="offer-card__btn" type="button">Заказать</button>
+                    <button class="card__btn" type="button">Заказать</button>
                 </div>
             </div>
         </article>
-
-        <article class="offer-card">
-            <img class="offer-card__img" src="img/pizza/met_p.webp" alt="Мясная пицца" loading="lazy" decoding="async"/>
-            <div class="offer-card__overlay"></div>
-
-            <span class="offer-card__badge">ПИЦЦА</span>
-
-            <div class="offer-card__content">
-                <p class="offer-card__title">Мясная пицца</p>
-                <p class="offer-card__desc">Пицца с мясной начинкой</p>
-                <div class="offer-card__footer">
-                    <div class="offer-card__price">
-                        <span class="offer-card__price-new">30 сом</span>
+        <article class="card card--offer">
+            <img class="card__img" src="img/pizza/met_p.webp" alt="Мясная пицца" decoding="async" />
+            <span class="card__badge">ПИЦЦА</span>
+            <div class="card__body">
+                <h3 class="card__title">Мясная пицца</h3>
+                <p class="card__desc">Пицца с мясной начинкой</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">30 TJS</span>
                     </div>
-                    <button class="offer-card__btn" type="button">Заказать</button>
+                    <button class="card__btn" type="button">Заказать</button>
                 </div>
             </div>
         </article>
-
-        <article class="offer-card">
-            <img class="offer-card__img" src="img/burger/b_mash.webp" alt="Бургер с грибами" loading="lazy" decoding="async"/>
-            <div class="offer-card__overlay"></div>
-
-            <span class="offer-card__badge">БУРГЕРЫ</span>
-
-            <div class="offer-card__content">
-                <p class="offer-card__title">Бургер с грибами</p>
-                <p class="offer-card__desc">Сочная котлета, чеддер и фирменный соус</p>
-                <div class="offer-card__footer">
-                    <div class="offer-card__price">
-                        <span class="offer-card__price-new">28 сом</span>
+        <article class="card card--offer">
+            <img class="card__img" src="img/burger/b_mash.webp" alt="Бургер с грибами" decoding="async" />
+            <span class="card__badge">БУРГЕРЫ</span>
+            <div class="card__body">
+                <h3 class="card__title">Бургер с грибами</h3>
+                <p class="card__desc">Сочная котлета, чеддер и фирменный соус</p>
+                <div class="card__footer">
+                    <div class="card__price">
+                        <span class="card__price-new">28 TJS</span>
                     </div>
-                    <button class="offer-card__btn" type="button">Заказать</button>
+                    <button class="card__btn" type="button">Заказать</button>
                 </div>
             </div>
         </article>
@@ -528,8 +499,8 @@
 <footer class="footer">
     <div class="footer_inner">
         <div class="footer_brand">
-            <a class="footer_logo" href="#">
-                <img class="logo" src="img/icon/Logo.svg" alt="Логотип ресторана">
+            <a class="logo" href="/">
+                <img src="img/icon/Logo.svg" alt="Логотип ресторана">
             </a>
             <p class="footer_desc">
                 Готовим пиццу, бургеры и горячие блюда из свежих ингредиентов.
@@ -548,7 +519,7 @@
             <h3 class="footer_title">Навигация</h3>
             <ul class="footer_list">
                 <li><a href="#menu">Меню</a></li>
-                <li><a href="#offers">Специальные предложения</a></li>
+                <li><a href="#special">Специальные предложения</a></li>
                 <li><a href="#popular">Популярный выбор</a></li>
                 <li><a href="#about">О нас</a></li>
             </ul>
@@ -574,7 +545,7 @@
     </div>
 
     <div class="footer_bottom">
-        <span>© 2026 Pizza House. Все права защищены.</span>
+        <span>© 2026 Resto. Все права защищены.</span>
         <a href="/privacy.php">Политика конфиденциальности</a>
     </div>
 </footer>
