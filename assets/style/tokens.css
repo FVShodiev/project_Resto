@@ -1,0 +1,39 @@
+:root {
+    /* Для страницы */
+    --bg-page: #1c1c1c;
+
+    /* Для текста */
+    --text-primary: #F4F1EA;
+    --text-heading: #FFFFFF;
+    --text-muted: #B8BCC6;
+    --text-accent: #141414;
+
+    /* Основы */
+    --accent-primary: #FF9800;
+    --accent-primary-hover: #E58600;
+
+
+    /* Типография */
+    --font-display: ;
+    --font-sans: ;
+    --text-h1: clamp(1.75rem, 3vw, 2.25rem);
+    --text-card-title: 1.125rem;
+    --text-body: 0.875rem;
+    --text-badge: 0.6875rem;
+
+    /* Радиусы */
+    --radius-card: 20px;
+    --radius-btn: 10px;
+    --radius-pill: 999px;
+
+    /* Отступы и размер */
+    --container-max: 1200px;
+    --gap-grid: 24px;
+    --gap-pills: 12px;
+
+    /* Отступы для мобилок-планшетов */
+    --container-padding-m: 20px;
+    
+    /* Для пк */
+    --container-padding-pc: 20px 60px;
+}
