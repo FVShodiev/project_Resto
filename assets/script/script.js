@@ -1,30 +1,37 @@
+(() => {
+  const menuSection = document.querySelector('#menu.cards-section--menu') || document;
+  const filterButtons = [...menuSection.querySelectorAll('.ul_cat button[data-category]')];
+  const productCards = [...menuSection.querySelectorAll('.cards-grid .card--menu[data-category]')];
 
-const filterButtons = document.querySelectorAll('.ul_cat button');
-const productCards = document.querySelectorAll('.p_card');
+  if (!filterButtons.length || !productCards.length) return;
 
-function filterProducts(category) {
-  productCards.forEach(card => {
-    if (card.dataset.category === category) {
-      card.classList.remove('hidden');
-    } else {
-      card.classList.add('hidden');
-    }
-  });
-}
+  function setActiveButton(activeBtn) {
+    filterButtons.forEach((btn) => {
+      const isActive = btn === activeBtn;
+      btn.classList.toggle('active', isActive);
+      btn.setAttribute('aria-pressed', String(isActive));
+    });
+  }
 
-filterButtons.forEach(btn => {
-  btn.addEventListener('click', () => {
-    // Убираем active у всех кнопок и добавляем на нажатую
-    filterButtons.forEach(b => b.classList.remove('active'));
-    btn.classList.add('active');
+  function filterProducts(category) {
+    productCards.forEach((card) => {
+      const matches = category === 'all' || card.dataset.category === category;
+      card.classList.toggle('hidden', !matches);
+    });
+  }
 
-    // Показываем только выбранную категорию
+  const categoryNav = menuSection.querySelector('.ul_cat');
+  categoryNav?.addEventListener('click', (event) => {
+    const btn = event.target.closest('button[data-category]');
+    if (!btn || !menuSection.contains(btn)) return;
+
+    setActiveButton(btn);
     filterProducts(btn.dataset.category);
   });
-});
 
-// Сразу при загрузке показываем категорию активной кнопки ("Пицца")
-const initialActive = document.querySelector('.ul_cat button.active');
-if (initialActive) {
+  const initialActive =
+    filterButtons.find((btn) => btn.classList.contains('active')) || filterButtons[0];
+
+  setActiveButton(initialActive);
   filterProducts(initialActive.dataset.category);
-}
+})();
